@@ -1,0 +1,9 @@
+Dec 10 12:00:01 testhost sshd[1001]: Failed password for root from 203.0.113.50 port 40001 ssh2
+Dec 10 12:00:04 testhost sshd[1002]: Failed password for root from 203.0.113.50 port 40002 ssh2
+Dec 10 12:00:07 testhost sshd[1003]: Failed password for invalid user test from 203.0.113.50 port 40003 ssh2
+Dec 10 12:00:10 testhost sshd[1004]: Failed password for alice from 203.0.113.50 port 40004 ssh2
+Dec 10 12:00:13 testhost sshd[1005]: Failed password for alice from 203.0.113.50 port 40005 ssh2
+Dec 10 12:00:16 testhost sshd[1006]: Failed password for alice from 203.0.113.50 port 40006 ssh2
+Dec 10 12:00:20 testhost sshd[1007]: Accepted password for alice from 203.0.113.50 port 40007 ssh2
+Dec 10 12:05:00 testhost sshd[1010]: Failed password for bob from 198.51.100.7 port 41001 ssh2
+Dec 10 12:05:09 testhost sshd[1011]: Accepted password for bob from 198.51.100.7 port 41002 ssh2
